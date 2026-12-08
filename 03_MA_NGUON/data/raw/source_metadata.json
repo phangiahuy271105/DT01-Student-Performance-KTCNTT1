@@ -1,0 +1,16 @@
+{
+  "dataset": "Student Performance",
+  "author": "Paulo Cortez",
+  "publisher": "UCI Machine Learning Repository",
+  "citation": "Cortez, P. (2008). Student Performance [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5TG7T",
+  "source_page": "https://archive.ics.uci.edu/dataset/320/student+performance",
+  "download_url": "https://archive.ics.uci.edu/static/public/320/student%2Bperformance.zip",
+  "downloaded_at": "2026-11-28T19:53:53.813324+07:00",
+  "license": "CC BY 4.0",
+  "sha256": {
+    "student-mat.csv": "e47f9ee225e1ee6e69b7564e6dac7123e80b8486677fe111f351964cef5dec80",
+    "student-por.csv": "a7594a11d7771c0efe1a740824e0e833da9c4cad07c39a9766a874575563fb3f",
+    "student.txt": "f8d3e734e237071312790ca667330c66d75e706317f8d5e2125c479d70e962c1"
+  },
+  "unit": "One student-course record; the two subjects include overlapping students."
+}

@@ -1,0 +1,9 @@
+﻿Môn,Tập con,n,G3_mean,G3_median,G3_std
+Toán,Toàn bộ mẫu gốc,395,10.42,11.0,4.58
+Toán,Loại G3 = 0 (chỉ G3 > 0),357,11.52,11.0,3.23
+Toán,Loại ngoại lệ absences (IQR),380,10.42,11.0,4.61
+Toán,Chỉ nhóm ngoại lệ absences (IQR),15,10.27,9.0,3.84
+Tiếng Bồ Đào Nha,Toàn bộ mẫu gốc,649,11.91,12.0,3.23
+Tiếng Bồ Đào Nha,Loại G3 = 0 (chỉ G3 > 0),634,12.19,12.0,2.69
+Tiếng Bồ Đào Nha,Loại ngoại lệ absences (IQR),628,11.94,12.0,3.25
+Tiếng Bồ Đào Nha,Chỉ nhóm ngoại lệ absences (IQR),21,10.76,10.0,2.41

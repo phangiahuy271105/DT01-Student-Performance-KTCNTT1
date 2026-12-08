@@ -1,0 +1,19 @@
+﻿CHẠY NOTEBOOK NHÓM ĐT01
+
+1. Giải nén toàn bộ gói, giữ nguyên thư mục data và outputs cạnh notebook.
+2. Môi trường đã kiểm tra: Python 3.12 (JupyterLab và Google Colab đều tương thích).
+   Cài thư viện cục bộ bằng: python -m pip install -r requirements.txt
+   (File requirements.txt dùng ngưỡng phiên bản tối thiểu để tương thích cả máy cục bộ lẫn Google Colab mà không ép hạ cấp gói sẵn có.)
+3. Mở Jupyter trong thư mục 03_MA_NGUON: python -m jupyterlab
+4. Mở DT01_Phan_tich_nhom.ipynb, chọn Restart Kernel and Run All Cells.
+5. Kết quả đầu ra:
+   - data/processed: 2 tệp CSV đã chuẩn hóa (395 dòng × 37 cột; 649 dòng × 37 cột)
+   - outputs/tables: 20 tệp CSV (kiểm tra 33 cột, hồ sơ G3 = 0, đối chiếu 382 HS trùng bằng pd.merge, thống kê mô tả, độ nhạy, GroupBy, Pivot Table)
+   - outputs/figures: 8 biểu đồ PNG (2 hình kiểm định Hình 3.1–3.2 của Phan Gia Huy + 6 biểu đồ phân tích Hình 1–6 của Triệu Hoàng Đăng Khoa)
+   - Ô kiểm thử QA cuối notebook xác nhận đủ tệp và khớp chéo số liệu toàn nhóm.
+
+Dữ liệu gốc có sẵn, không cần kết nối mạng để đọc dữ liệu khi chạy bộ đầy đủ.
+Nếu thiếu dữ liệu gốc, phần đầu có thể tải lại từ UCI và cần mạng.
+Trên Colab: tải notebook cùng thư mục data vào cùng thư mục làm việc trước khi chạy.
+Không chỉ tải riêng notebook vì sẽ thiếu dữ liệu/metadata đi kèm.
+Không cộng 395 và 649 thành số học sinh độc lập; giữ phân biệt hai môn (382 học sinh trùng nhau đã được kiểm chứng trực tiếp qua pd.merge trên 13 thuộc tính).

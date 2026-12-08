@@ -1,0 +1,10 @@
+﻿BỘ NỘP CUỐI KỲ NHÓM ĐT01 — CẬP NHẬT NGÀY 08/12/2026
+
+Kho lưu trữ GitHub công khai: https://github.com/phangiahuy271105/DT01-Student-Performance-KTCNTT1
+
+01_BAO_CAO: báo cáo tiểu luận hoàn thiện theo mẫu Trường ĐH Nguyễn Tất Thành (Word và PDF), cấu trúc 4 chương (Giới thiệu đề tài; Cơ sở lý thuyết; Quá trình làm; Sơ đồ, biểu đồ và kết luận), có Bìa chính, Bìa phụ, Lời cảm ơn, Tờ Nhiệm vụ đồ án, Lời mở đầu, Phiếu chấm thi BM-ChT-11 (đóng góp 100% và bảng phân công kỹ thuật) và Phụ lục đã gắn link GitHub công khai.
+03_MA_NGUON: notebook chung DT01_Phan_tich_nhom.ipynb (26 ô, 12 ô mã chạy sạch 0 lỗi, có ô kiểm thử QA cuối notebook), dữ liệu gốc/xử lý (2 CSV 37 cột), 20 bảng CSV (bao gồm kiểm định 33 cột, hồ sơ G3 = 0, đối chiếu 382 HS trùng qua pd.merge), 8 biểu đồ PNG (2 hình kiểm định Hình 3.1–3.2 của Huy + 6 biểu đồ phân tích Hình 1–6 của Khoa), requirements.txt tương thích Jupyter/Colab và hướng dẫn chạy.
+
+Lưu ý:
+- Phần slide và kịch bản thuyết trình giữa kỳ đã hoàn thành nên đã được lược bỏ khỏi bộ nộp cuối kỳ.
+- Kiểm tra lại thông tin thành viên, MSSV, lớp 24DTH1B và giảng viên ThS. Đào Lê Thành trên các trang thủ tục đầu báo cáo trước khi in/nộp.
